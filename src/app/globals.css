@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-color: #1E88E5;
+  --secondary-color: #0D47A1;
+  --success-color: #4CAF50;
+  --warning-color: #FF5722;
+  --info-color: #2196F3;
+  --background-color: #F9FAFB;
+  --card-background: #FFFFFF;
+}
+
+body {
+  color: #333;
+  background-color: var(--background-color);
+}
+
+.main-header {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  text-align: center;
+  font-weight: bold;
+}
+
+.subheader {
+  font-size: 1.5rem;
+  color: var(--secondary-color);
+  margin-top: 0;
+}
+
+.metric-card {
+  background-color: var(--card-background);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease-in-out;
+}
+
+.metric-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.metric-value {
+  font-size: 3rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.metric-label {
+  font-size: 1.2rem;
+  text-align: center;
+  color: #555;
+}
+
+.warning-text {
+  color: var(--warning-color);
+  font-weight: bold;
+}
+
+.success-text {
+  color: var(--success-color);
+  font-weight: bold;
+}
+
+.info-text {
+  color: var(--info-color);
+  font-weight: bold;
+}
+
+.file-drop-area {
+  border: 2px dashed #cbd5e0;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.file-drop-area.active {
+  border-color: var(--primary-color);
+  background-color: rgba(30, 136, 229, 0.05);
+}
+
+/* Tabs styling */
+.tab-container {
+  border-bottom: 1px solid #e2e8f0;
+  margin-bottom: 1rem;
+}
+
+.tab {
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.tab.active {
+  color: var(--primary-color);
+  border-bottom-color: var(--primary-color);
+}
+
+/* Button styling */
+.btn-primary {
+  @apply bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition-colors;
+}
+
+.btn-secondary {
+  @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-bold py-2 px-4 rounded transition-colors;
+}
+
+.btn-success {
+  @apply bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded transition-colors;
+}
+
+.btn-warning {
+  @apply bg-yellow-600 hover:bg-yellow-700 text-white font-bold py-2 px-4 rounded transition-colors;
+}
+
+.btn-danger {
+  @apply bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded transition-colors;
+}
